@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - GameTech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo"><img src="images1/gametechlogo.png" width="125px"></div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <img src="images/cart.png" width="30px" height="30px">
+            <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+
+    <div class="small-container">
+        <div class="row row-2" style="justify-content: space-between; margin: 80px auto 40px;">
+            <h2>All Products</h2>
+            <select style="border: 1px solid #ff523b; padding: 5px; outline: none;">
+                <option>Default Sorting</option>
+                <option>Sort by price</option>
+                <option>Sort by popularity</option>
+                <option>Sort by rating</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <!-- Row 1 -->
+            <div class="col-4">
+                <img src="images1/gamingpc1.webp">
+                <h4>Sigma Aurora White Desktop Gaming PC | AMD Ryzen 5 5600 | 16GB RAM | 512GB SSD | RTX 5060 | Windows 11 Pro</h4>
+                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i></div>
+                <p>₱54,899</p>
+            </div>
+            <div class="col-4">
+                <img src="images1/mousepad.webp">
+                <h4>PWNAGE Precision Pad Gaming Mouse Pad (Red) (PPP-MP-R)</h4>
+                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i></div>
+                <p>₱1,099.00</p>
+            </div>
+            <div class="col-4">
+                <img src="images1/wristrest.webp">
+                <h4>Glorious PC Gaming Race Wooden Keyboard Wrist Rest Fits Compact (Golden Oak)</h4>
+                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-o"></i><i class="fa fa-star-o"></i></div>
+                <p>₱1,599</p>
+            </div>
+            <div class="col-4">
+                <img src="images1/mic.webp">
+                <h4>HyperX Solocast USB Gaming Microphone (White) For PC/MAC/PS5/PS4</h4>
+                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i></div>
+                <p>₱2,299</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="page-btn" style="margin: 0 auto 80px;">
+            <span style="display:inline-block; border:1px solid #ff523b; margin-left:10px; width:40px; height:40px; text-align:center; line-height:40px; cursor:pointer; transition: 0.5s;">1</span>
+            <span style="display:inline-block; border:1px solid #ff523b; margin-left:10px; width:40px; height:40px; text-align:center; line-height:40px; cursor:pointer;">2</span>
+            <span style="display:inline-block; border:1px solid #ff523b; margin-left:10px; width:40px; height:40px; text-align:center; line-height:40px; cursor:pointer;">3</span>
+            <span style="display:inline-block; border:1px solid #ff523b; margin-left:10px; width:40px; height:40px; text-align:center; line-height:40px; cursor:pointer;">&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-2">
+                    <img src="images1/gametechlogo.png">
+                    <p>Explore our full catalog of cutting-edge technology and precision-engineered gaming gear.
+                        Built for gamers, creators, and tech enthusiasts who refuse to compromise on power.</p>
+                </div>
+            </div>
+            <hr>
+<div class="copyright-bar">
+    <div class="container">
+        <p>© Copyright <strong>GameTech</strong>. All Rights Reserved.</p>
+        <p>Design by <a href="#">GameTech</a></p>
+    </div>
+</div>
+        </div>
+    </div>
+
+<script>
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = "0px";
+
+    function menutoggle() {
+        if (MenuItems.style.maxHeight == "0px") {
+            // Change 200px to 300px here
+            MenuItems.style.maxHeight = "300px"; 
+        } else {
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+</script>
+
+</body>
+</html>

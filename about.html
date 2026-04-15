@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - GameTech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo"><img src="images1/gametechlogo.png" width="125px"></div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <img src="images/cart.png" width="30px" height="30px">
+            <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <div class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <h1>Our Story</h1>
+                    <p>GameTech was founded on the belief that cutting-edge technology and high-performance gaming hardware shouldn't be out of reach. We bridge the gap between premium innovation and affordability, ensuring every gamer has the power to play at their absolute best.</p>
+                    <a href="products.html" class="btn">Explore Products &#8594;</a>
+                </div>
+                <div class="col-2">
+                    <img src="images1/fullps5.png">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Values Section -->
+    <div class="categories">
+        <div class="small-container">
+            <h2 class="title">Our Values</h2>
+            <div class="row">
+                <div class="col-3" style="text-align: center;">
+                    <i class="fa fa-heart" style="font-size: 30px; color: #ff523b;"></i>
+                    <h3>Quality</h3>
+                    <p>We source only high-grade components and premium hardware, rigorously tested to handle extreme performance and long-term durability.</p>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <i class="fa fa-globe" style="font-size: 30px; color: #ff523b;"></i>
+                    <h3>Sustainability</h3>
+                    <p>We are committed to the future of our planet through eco-friendly packaging and supporting energy-efficient hardware innovations.</p>
+                </div>
+                <div class="col-3" style="text-align: center;">
+                    <i class="fa fa-bolt" style="font-size: 30px; color: #ff523b;"></i>
+                    <h3>Innovation</h3>
+                    <p>Always staying ahead of the curve, we provide the latest in processing power, graphics technology, and next-gen gaming peripherals.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (Standardized) -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and IOS Mobile Phone</p>
+                    <div class="app-logo">
+                        <img src="images/play-store.png">
+                        <img src="images/app-store.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="images1/gametechlogo.png">
+                    <p>Our mission is to empower the digital generation by making high-end technology and professional-grade gaming gear accessible to everyone.</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><i class="fa fa-facebook"></i> Facebook</li>
+                        <li><i class="fa fa-twitter"></i> Twitter</li>
+                        <li><i class="fa fa-instagram"></i> Instagram</li>
+                        <li><i class="fa fa-youtube"></i> YouTube</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+<div class="copyright-bar">
+    <div class="container">
+        <p>© Copyright <strong>GameTech</strong>. All Rights Reserved.</p>
+        <p>Design by <a href="#">GameTech</a></p>
+    </div>
+</div>
+        </div>
+    </div>
+
+<script>
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = "0px";
+
+    function menutoggle() {
+        if (MenuItems.style.maxHeight == "0px") {
+            // Change 200px to 300px here
+            MenuItems.style.maxHeight = "300px"; 
+        } else {
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+</script>
+
+</body>
+</html>

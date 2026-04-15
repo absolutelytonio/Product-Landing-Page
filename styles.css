@@ -1,0 +1,531 @@
+/* --- GLOBAL STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Page slides up slightly */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fix for all links - removes default underlines */
+a {
+    text-decoration: none;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+p {
+    color: #555;
+}
+
+.logo img {
+    width: 200px;
+    mix-blend-mode: multiply; /* This removes the white background from the image */
+    vertical-align: middle;
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px 0; /* 10px top/bottom */
+}
+
+.navbar img {
+    cursor: pointer;
+    vertical-align: middle; /* Aligns image with text baseline */
+    margin-left: 20px;     /* Gives space between Contact Us and the Cart */
+}
+
+/* Specifically for the cart icon to ensure it's not too big or small */
+.navbar img[src*="cart.png"] {
+    width: 30px;
+    height: auto;
+}
+
+.logo {
+    flex-basis: 30%; /* Gives the logo a set amount of space */
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    flex: 1;
+    text-align: right;
+    display: flex;       /* Add this */
+    align-items: center; /* Add this */
+    justify-content: flex-end; /* Add this */
+}
+
+nav ul {
+    display: inline-block;
+    list-style-type: none;
+    margin-bottom: 0; 
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+    line-height: 1;
+}
+
+nav ul li a {
+    transition: color 0.3s ease;
+    font-weight: 500;
+    position: relative;
+}
+
+/* Nav Bar Hover Effect */
+nav ul li a:hover {
+    color: #ff523b;
+}
+
+nav ul li a::after {
+    content: '';
+    width: 0;
+    height: 2px;
+    background: #ff523b;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* --- CONTAINERS & ROWS --- */
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.small-container {
+    max-width: 1080px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* --- COLUMNS --- */
+.col-2 {
+    flex-basis: 50%;
+    min-width: 300px;
+}
+
+.col-2 img {
+    max-width: 100%;
+    padding: 0; /* Removes the 50px gap around the image */
+}
+
+.col-2 h1 {
+    font-size: 50px;
+    line-height: 60px;
+    margin: 25px 0;
+}
+
+.col-3 {
+    flex-basis: 30%;
+    min-width: 250px;
+    margin-bottom: 30px;
+}
+
+.col-3 img {
+    width: 100%;
+}
+
+.col-4 {
+    flex-basis: 25%;
+    padding: 10px;
+    min-width: 200px;
+    margin-bottom: 50px;
+    transition: transform 0.5s;
+}
+
+.col-4 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.col-4:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- BUTTONS --- */
+.btn {
+    display: inline-block;
+    background: #ff523b;
+    color: #fff;
+    padding: 10px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    transition: all 0.3s;
+    text-decoration: none; /* REMOVES UNDERLINE */
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #e14a2f;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-decoration: none; /* ENSURES NO UNDERLINE ON HOVER */
+}
+
+/* --- SECTIONS --- */
+.header {
+    height: 100vh; /* This makes the element 100% of the screen height */
+    width: 100%;
+    background: radial-gradient(#fff, #ffd6d6);
+}
+
+.header .row {
+    margin-top: 20px; 
+}
+
+.header .col-2 img {
+    max-width: 90%; /* Stops it from being too overwhelming */
+    padding: 0;
+    margin-top: -30px; /* Pulls it up slightly to align with text */
+    filter: drop-shadow(20px 20px 40px rgba(0,0,0,0.15)); /* Adds a soft, realistic shadow */
+    animation: float 4s ease-in-out infinite; /* Optional: Makes the PS5 hover slightly */
+}
+
+/* Optional Floating Animation for tech vibe */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Ensure text and image are centered vertically */
+.header .row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh; /* Gives it more breathing room */
+}
+
+.categories {
+    margin: 70px 0;
+}
+
+.title {
+    text-align: center;
+    margin: 0 auto 80px;
+    position: relative;
+    line-height: 60px;
+    color: #555;
+}
+
+.title::after {
+    content: '';
+    background: #ff523b;
+    width: 80px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.rating .fa {
+    color: #ff523b;
+}
+
+/* --- OFFER SECTION --- */
+.offer {
+    background: radial-gradient(#fff, #ffd6d6);
+    margin-top: 80px;
+    padding: 30px 0;
+}
+
+.offer-img {
+    mix-blend-mode: multiply; /* This makes the white background transparent */
+    width: 150%;
+    max-width: 650px; /* This makes the item look bigger */
+    display: block;
+    margin: auto;
+    
+}
+
+.col-2 .offer-img {
+    padding: 0;
+}
+
+/* --- TESTIMONIALS (FIXED) --- */
+.testimonial {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.testimonial .col-3 {
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.5s;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.testimonial .col-3:hover {
+    transform: translateY(-10px);
+}
+
+.fa.fa-quote-left {
+    font-size: 34px;
+    color: #ff523b;
+}
+
+.col-3 p {
+    font-size: 13px;
+    margin: 15px 0;
+    color: #777;
+    line-height: 1.6;
+}
+
+.testimonial .col-3 img {
+    width: 60px;
+    margin-top: 20px;
+    border-radius: 50%;
+    border: 2px solid #ff523b; /* Accent circle around photo */
+}
+
+.testimonial .col-3 h3 {
+    font-weight: 600;
+    color: #555;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* --- BRANDS --- */
+.brands {
+    margin: 100px auto;
+}
+
+.col-5 {
+    width: 160px;
+}
+
+.col-5 img {
+    width: 100%;
+    cursor: pointer;
+    filter: grayscale(100%);
+}
+
+.col-5 img:hover {
+    filter: grayscale(0);
+}
+
+/* --- FOOTER (FIXED ALIGNMENT) --- */
+.footer {
+    background: #000;
+    color: #8a8a8a;
+    font-size: 14px;
+    padding: 60px 0 20px;
+}
+
+.footer .row {
+    align-items: flex-start;
+}
+
+.footer h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.footer-col-1 {
+    flex-basis: 30%;
+}
+
+.footer-col-2 {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-col-2 img {
+    background: transparent;
+    filter: invert(1) brightness(2); 
+    mix-blend-mode: lighten;       
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.footer-col-3, .footer-col-4 {
+    flex-basis: 15%;
+    text-align: left; /* Cleaner list alignment */
+}
+
+.footer ul {
+    list-style-type: none;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.footer ul li:hover {
+    color: #fff;
+}
+
+/* Icon spacing for Social Media */
+.footer-col-4 i {
+    width: 20px;
+    margin-right: 10px;
+    color: #ff523b;
+}
+
+.app-logo {
+    margin-top: 20px;
+}
+
+.app-logo img {
+    width: 140px;
+    margin-right: 10px;
+}
+
+.footer hr {
+    border: none;
+    background: #b5b5b5;
+    height: 1px;
+    margin: 20px 0;
+}
+
+/* --- NEW COPYRIGHT BAR STYLE --- */
+.copyright-bar {
+    background: #000; /* Pure black background */
+    padding: 25px 0;
+    text-align: center;
+}
+
+.copyright-bar p {
+    color: #8a8a8a; /* Soft grey for secondary text (easier on the eyes) */
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Make the brand name pure white */
+.copyright-bar strong {
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Style the "Design by" link as white or your theme red */
+.copyright-bar a {
+    color: #fff; /* White link */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Optional: Link turns red when you hover over it */
+.copyright-bar a:hover {
+    color: #ff523b; 
+    text-decoration: underline;
+}
+
+/* --- MEDIA QUERIES (FIXED MOBILE MENU) --- */
+.menu-icon {
+    width: 28px;
+    margin-left: 20px;
+    display: none;
+    cursor: pointer;
+}
+
+/* --- IMPROVED MOBILE MENU --- */
+@media only screen and (max-width: 800px) {
+    nav ul {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        /* Modern Glassmorphism Look */
+        background: rgba(40, 40, 40, 0.95); 
+        backdrop-filter: blur(10px); /* This blurs the content behind the menu */
+        
+        width: 100%;
+        overflow: hidden;
+        transition: max-height 0.5s ease-in-out;
+        z-index: 100;
+        text-align: center;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav ul li {
+        display: block;
+        margin: 0;
+        transition: 0.3s;
+    }
+
+    /* Subtle separator line */
+    nav ul li {
+        border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+
+    nav ul li a {
+        color: #fff;
+        display: block;
+        padding: 18px 0;
+        font-size: 17px;
+        letter-spacing: 1px;
+        text-transform: uppercase; /* Makes it look more like a pro store */
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    /* IMPROVED HOVER / ACTIVE STATE */
+    nav ul li a:hover {
+        background: rgba(255, 82, 59, 0.1); /* Very subtle red tint background */
+        color: #ff523b;
+    }
+
+    /* If you want that red line to look better, use this: */
+    nav ul li a:hover {
+        border-left: 5px solid #ff523b; /* A vertical red bar looks cleaner on mobile */
+    }
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .row {
+        text-align: center;
+    }
+    .col-2, .col-3, .col-4 {
+        flex-basis: 100%;
+    }
+    .col-2 h1 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+}
